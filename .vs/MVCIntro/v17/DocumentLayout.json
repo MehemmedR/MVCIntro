@@ -1,0 +1,164 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mehemmed\\source\\repos\\MVCIntro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE9DF9B7-076C-4A20-BE42-464673D7B37F}|MVCIntro\\MVCIntro.csproj|c:\\users\\mehemmed\\source\\repos\\mvcintro\\mvcintro\\views\\home\\index1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE9DF9B7-076C-4A20-BE42-464673D7B37F}|MVCIntro\\MVCIntro.csproj|solutionrelative:mvcintro\\views\\home\\index1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE9DF9B7-076C-4A20-BE42-464673D7B37F}|MVCIntro\\MVCIntro.csproj|c:\\users\\mehemmed\\source\\repos\\mvcintro\\mvcintro\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE9DF9B7-076C-4A20-BE42-464673D7B37F}|MVCIntro\\MVCIntro.csproj|solutionrelative:mvcintro\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE9DF9B7-076C-4A20-BE42-464673D7B37F}|MVCIntro\\MVCIntro.csproj|c:\\users\\mehemmed\\source\\repos\\mvcintro\\mvcintro\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE9DF9B7-076C-4A20-BE42-464673D7B37F}|MVCIntro\\MVCIntro.csproj|solutionrelative:mvcintro\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE9DF9B7-076C-4A20-BE42-464673D7B37F}|MVCIntro\\MVCIntro.csproj|c:\\users\\mehemmed\\source\\repos\\mvcintro\\mvcintro\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE9DF9B7-076C-4A20-BE42-464673D7B37F}|MVCIntro\\MVCIntro.csproj|solutionrelative:mvcintro\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE9DF9B7-076C-4A20-BE42-464673D7B37F}|MVCIntro\\MVCIntro.csproj|c:\\users\\mehemmed\\source\\repos\\mvcintro\\mvcintro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE9DF9B7-076C-4A20-BE42-464673D7B37F}|MVCIntro\\MVCIntro.csproj|solutionrelative:mvcintro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE9DF9B7-076C-4A20-BE42-464673D7B37F}|MVCIntro\\MVCIntro.csproj|c:\\users\\mehemmed\\source\\repos\\mvcintro\\mvcintro\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE9DF9B7-076C-4A20-BE42-464673D7B37F}|MVCIntro\\MVCIntro.csproj|solutionrelative:mvcintro\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE9DF9B7-076C-4A20-BE42-464673D7B37F}|MVCIntro\\MVCIntro.csproj|c:\\users\\mehemmed\\source\\repos\\mvcintro\\mvcintro\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EE9DF9B7-076C-4A20-BE42-464673D7B37F}|MVCIntro\\MVCIntro.csproj|solutionrelative:mvcintro\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE9DF9B7-076C-4A20-BE42-464673D7B37F}|MVCIntro\\MVCIntro.csproj|c:\\users\\mehemmed\\source\\repos\\mvcintro\\mvcintro\\mvcintro.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EE9DF9B7-076C-4A20-BE42-464673D7B37F}|MVCIntro\\MVCIntro.csproj|solutionrelative:mvcintro\\mvcintro.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index1.cshtml",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\MVCIntro\\MVCIntro\\Views\\Home\\Index1.cshtml",
+              "RelativeDocumentMoniker": "MVCIntro\\Views\\Home\\Index1.cshtml",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\MVCIntro\\MVCIntro\\Views\\Home\\Index1.cshtml",
+              "RelativeToolTip": "MVCIntro\\Views\\Home\\Index1.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T18:57:03.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\MVCIntro\\MVCIntro\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCIntro\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\MVCIntro\\MVCIntro\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "MVCIntro\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T18:48:06.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\MVCIntro\\MVCIntro\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "MVCIntro\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\MVCIntro\\MVCIntro\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "MVCIntro\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T18:44:32.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\MVCIntro\\MVCIntro\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCIntro\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\MVCIntro\\MVCIntro\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MVCIntro\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T18:38:52.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\MVCIntro\\MVCIntro\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MVCIntro\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\MVCIntro\\MVCIntro\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MVCIntro\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T18:03:24.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\MVCIntro\\MVCIntro\\appsettings.json",
+              "RelativeDocumentMoniker": "MVCIntro\\appsettings.json",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\MVCIntro\\MVCIntro\\appsettings.json",
+              "RelativeToolTip": "MVCIntro\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-15T17:00:36.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MVCIntro",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\MVCIntro\\MVCIntro\\MVCIntro.csproj",
+              "RelativeDocumentMoniker": "MVCIntro\\MVCIntro.csproj",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\MVCIntro\\MVCIntro\\MVCIntro.csproj",
+              "RelativeToolTip": "MVCIntro\\MVCIntro.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-15T16:59:33.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\MVCIntro\\MVCIntro\\Program.cs",
+              "RelativeDocumentMoniker": "MVCIntro\\Program.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\MVCIntro\\MVCIntro\\Program.cs",
+              "RelativeToolTip": "MVCIntro\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T16:52:28.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
